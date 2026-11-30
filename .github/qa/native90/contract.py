@@ -1,5 +1,32 @@
 """External native retention acceptance; never used to assign or count a queue."""
-import hashlib,json,pathlib,re,importlib.util,urllib.request
+import hashlib,json,pathlib,re,importlib.util,urllib.request,zipfile,struct
+
+HOTFIX_NATIVE_BASE={'fileName':'svitlo-candidate-90-53df6ee8d4d6.apk',
+ 'apkUrl':'https://raw.githubusercontent.com/oleksii-kyrsenko/svitlo-updates/4dee910bcb3981568ba689c330b401d1f3510582/candidate/svitlo-candidate-90-53df6ee8d4d6.apk',
+ 'sha256':'53df6ee8d4d6fa3347653bf67d0fd494ec091b5458d8fda422d9940cb9876e47','size':82382062,
+ 'sourceCommit':'33a2f8f8922e8df7d53bb7b5c7bf91d2f5682e94'}
+
+def verify_runtime_only(base,candidate):
+ def signature(name):return bool(re.fullmatch(r'META-INF/[^/]+\.(?:SF|RSA|DSA|EC|MF)',name,re.I))
+ def member_sha(archive,name):
+  h=hashlib.sha256()
+  with archive.open(name) as source:
+   for block in iter(lambda:source.read(1048576),b''):h.update(block)
+  return h.hexdigest()
+ with zipfile.ZipFile(base) as old,zipfile.ZipFile(candidate) as new:
+  for archive in [old,new]:
+   if len(archive.namelist())!=len(set(archive.namelist())):raise ValueError('Duplicate APK entry')
+  original={n for n in old.namelist() if not signature(n)};current={n for n in new.namelist() if not signature(n)}
+  if original!=current:raise ValueError('Native or asset entry set changed')
+  changed=[name for name in sorted(original) if member_sha(old,name)!=member_sha(new,name)]
+  if changed!=['assets/index.android.bundle']:raise ValueError('Runtime-only hotfix changed native code, manifest, resources or assets')
+  headers=[]
+  for archive in [old,new]:
+   with archive.open('assets/index.android.bundle') as source:header=source.read(12)
+   if len(header)!=12:raise ValueError('Missing Hermes bytecode header')
+   headers.append(struct.unpack('<QI',header))
+  if headers[0]!=headers[1] or headers[0]!=(0x1F1903C103BC1FC6,96):raise ValueError('Hermes bytecode version changed')
+  return {'method':'independent-ZIP-member-SHA256-comparison','unchangedEntries':len(original)-1,'onlyChangedEntry':changed[0],'hermesVersion':96,'nativeAndAssetBytesUnchanged':True}
 
 def digest(path):
  h=hashlib.sha256()
@@ -65,6 +92,8 @@ def validate_metadata(candidate,baseline):
  if not isinstance(candidate.get('size'),int) or isinstance(candidate['size'],bool) or not 1_000_000<=candidate['size']<=150_000_000:raise ValueError('Candidate APK size missing')
  if not re.fullmatch(r'[a-f0-9]{40}',candidate.get('sourceCommit','')):raise ValueError('Clean source commit pin required')
  if not re.fullmatch(r'svitlo-candidate-90(?:-[a-z0-9]+)*\.apk',candidate.get('fileName','')):raise ValueError('Candidate file must bind build90')
+ if candidate.get('nativeBuild') is False:
+  if candidate.get('buildMethod')!='verified-js-only-rebundle' or candidate.get('nativeBase')!=HOTFIX_NATIVE_BASE:raise ValueError('Runtime hotfix requires the exact reviewed full native base90')
  candidate_url(candidate)
  return candidate
 
@@ -81,6 +110,12 @@ def prepare():
   assert_bytes(path,m)
   report=c.verify_apk(path,{'apkSize':m['size'],'apkSha256':m['sha256'],'versionCode':m['versionCode'],'version':m['version']},diagnostics=out/(label+'-signature'))
   (out/(label+'-verification.json')).write_text(json.dumps(report,indent=2)+'\n')
+ if candidate.get('nativeBuild') is False:
+  path=pathlib.Path('candidate')/HOTFIX_NATIVE_BASE['fileName']
+  if not path.exists():download(HOTFIX_NATIVE_BASE,path)
+  assert_bytes(path,HOTFIX_NATIVE_BASE)
+  proof=verify_runtime_only(path,pathlib.Path('candidate')/candidate['fileName'])
+  (out/'runtime-only-native-inheritance.json').write_text(json.dumps(proof,indent=2)+'\n')
  helper=root/'qa-input-helper.apk'
  if digest(helper)!='8994981c535eb14413f9169940f964563fba32124db256c9f96c0073b704befa':raise ValueError('QA input helper hash differs')
  print('Exact baseline89 and candidate90 binary hashes, package versions and pinned certificate verified')

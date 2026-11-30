@@ -1,6 +1,22 @@
-import importlib.util,unittest,tempfile,pathlib,hashlib,json
+import importlib.util,unittest,tempfile,pathlib,hashlib,json,zipfile,struct
 s=importlib.util.spec_from_file_location('native',pathlib.Path(__file__).with_name('contract.py'));m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
 class NativeContract(unittest.TestCase):
+ def test_runtime_hotfix_cannot_change_dex_manifest_native_libraries_assets_or_hermes_version(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=pathlib.Path(directory);base=root/'base.apk';candidate=root/'candidate.apk'
+   header=struct.pack('<QI',0x1F1903C103BC1FC6,96)
+   original={'AndroidManifest.xml':b'manifest','classes.dex':b'dex','lib/arm64-v8a/libapp.so':b'native','assets/icon.png':b'asset','assets/index.android.bundle':header+b'old','META-INF/OLD.RSA':b'old-signature'}
+   def write(path,entries):
+    with zipfile.ZipFile(path,'w') as archive:
+     for name,value in entries.items():archive.writestr(name,value)
+   write(base,original);updated={**original,'assets/index.android.bundle':header+b'fixed','META-INF/OLD.RSA':b'new-signature'};write(candidate,updated)
+   self.assertTrue(m.verify_runtime_only(base,candidate)['nativeAndAssetBytesUnchanged'])
+   for name in ['AndroidManifest.xml','classes.dex','lib/arm64-v8a/libapp.so','assets/icon.png']:
+    write(candidate,{**updated,name:b'changed'})
+    with self.subTest(entry=name),self.assertRaises(ValueError):m.verify_runtime_only(base,candidate)
+   for entries in [{**updated,'new-resource':b'extra'},{k:v for k,v in updated.items() if k!='assets/icon.png'},{**updated,'assets/index.android.bundle':struct.pack('<QI',0x1F1903C103BC1FC6,97)+b'fixed'},original]:
+    write(candidate,entries)
+    with self.assertRaises(ValueError):m.verify_runtime_only(base,candidate)
  def test_installed_hash_and_version_are_required(self):
   with tempfile.TemporaryDirectory() as d:
    data=b'actual installed source APK';meta={'packageName':'ua.svitlo.app.testing','versionCode':89,'size':len(data),'sha256':hashlib.sha256(data).hexdigest()}
