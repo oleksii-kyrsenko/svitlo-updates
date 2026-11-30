@@ -5,7 +5,7 @@ on:
       suite:
         description: Acceptance suite for the same sealed candidate90
         type: choice
-        options: [all, native, live, historical, street]
+        options: [all, native, live, historical, street, upload]
         default: all
         required: false
       api:
@@ -23,6 +23,22 @@ on:
 permissions:
   contents: read
 jobs:
+  upload:
+    needs: plan
+    if: inputs.suite == 'upload'
+    name: Upload exact accepted hotfix90 to existing draft release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require all nine exact Android checks before uploading unchanged release bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 .github/qa/test-hotfix90-upload.py && python3 .github/qa/hotfix90-upload.py
   plan:
     runs-on: ubuntu-24.04
     outputs:
