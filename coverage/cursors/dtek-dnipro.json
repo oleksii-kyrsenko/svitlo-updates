@@ -186,7 +186,120 @@
       "cityCrawls": {
         "3e3484743d535dfa0bd7": {
           "crawlStatus": "partial",
-          "observedHouses": [],
+          "observedHouses": [
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Алчевська",
+              "house": "4",
+              "providerStreetId": "439"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Алчевська",
+              "house": "6",
+              "providerStreetId": "439"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "19",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "21",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "23",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "25",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "27",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "30",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "32",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "34",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "36",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "37",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "38",
+              "providerStreetId": "441"
+            },
+            {
+              "regionId": "UA-12",
+              "settlement": "м. Дніпро",
+              "community": "Дніпровська міська громада",
+              "street": "вул. Амундсена",
+              "house": "40",
+              "providerStreetId": "441"
+            }
+          ],
           "contexts": {
             "UA-12|м. Дніпро": {
               "status": "resolved",
@@ -205,49 +318,136 @@
             "method": "nominatim-municipality",
             "cityId": "osm-relation-1017311"
           },
-          "auditSamples": [],
+          "auditSamples": [
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Алчевська",
+              "house": "4",
+              "queue": "13.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=439&houseId=13107",
+              "checkedAt": 1797257585343
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Алчевська",
+              "house": "6",
+              "queue": "13.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=439&houseId=13109",
+              "checkedAt": 1797257589600
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "19",
+              "queue": "17.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13191",
+              "checkedAt": 1797257644340
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "21",
+              "queue": "17.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13196",
+              "checkedAt": 1797257648660
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "23",
+              "queue": "17.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13199",
+              "checkedAt": 1797257652503
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "25",
+              "queue": "17.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13200",
+              "checkedAt": 1797257656725
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "27",
+              "queue": "17.1",
+              "status": "ready",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13201",
+              "checkedAt": 1797257661032
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "30",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13222",
+              "checkedAt": 1797257671561
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "32",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13230",
+              "checkedAt": 1797257680990
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "34",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13236",
+              "checkedAt": 1797257689670
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "36",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13240",
+              "checkedAt": 1797257700095
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "37",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13248",
+              "checkedAt": 1797257706405
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "38",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13250",
+              "checkedAt": 1797257712419
+            },
+            {
+              "settlement": "м. Дніпро",
+              "street": "вул. Амундсена",
+              "house": "40",
+              "queue": null,
+              "status": "unconfirmed",
+              "sourceUrl": "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/group?regionId=3&dsoId=301&cityId=6&streetId=441&houseId=13264",
+              "checkedAt": 1797257720910
+            }
+          ],
           "streetInventory": {
             "queries": [
-              "пров. сн",
-              "пров. со",
-              "пров. сп",
-              "пров. ср",
-              "пров. сс",
-              "пров. ст",
-              "пров. су",
-              "пров. сф",
-              "пров. сх",
-              "пров. сц",
-              "пров. сч",
-              "пров. сш",
-              "пров. сщ",
-              "пров. сь",
-              "пров. сю",
-              "пров. ся",
-              "пров. сы",
-              "пров. сэ",
-              "пров. съ",
-              "пров. сё",
-              "пров. сa",
-              "пров. сb",
-              "пров. сc",
-              "пров. сd",
-              "пров. сe",
-              "пров. сf",
-              "пров. сg",
-              "пров. сh",
-              "пров. сi",
-              "пров. сj",
-              "пров. сk",
-              "пров. сl",
-              "пров. сm",
-              "пров. сn",
-              "пров. сo",
-              "пров. сp",
-              "пров. сq",
-              "пров. сr",
-              "пров. сs",
-              "пров. сt",
               "пров. сu",
               "пров. сv",
               "пров. сw",
@@ -5165,7 +5365,47 @@
               "пров. сй",
               "пров. ск",
               "пров. сл",
-              "пров. см"
+              "пров. см",
+              "пров. сн",
+              "пров. со",
+              "пров. сп",
+              "пров. ср",
+              "пров. сс",
+              "пров. ст",
+              "пров. су",
+              "пров. сф",
+              "пров. сх",
+              "пров. сц",
+              "пров. сч",
+              "пров. сш",
+              "пров. сщ",
+              "пров. сь",
+              "пров. сю",
+              "пров. ся",
+              "пров. сы",
+              "пров. сэ",
+              "пров. съ",
+              "пров. сё",
+              "пров. сa",
+              "пров. сb",
+              "пров. сc",
+              "пров. сd",
+              "пров. сe",
+              "пров. сf",
+              "пров. сg",
+              "пров. сh",
+              "пров. сi",
+              "пров. сj",
+              "пров. сk",
+              "пров. сl",
+              "пров. сm",
+              "пров. сn",
+              "пров. сo",
+              "пров. сp",
+              "пров. сq",
+              "пров. сr",
+              "пров. сs",
+              "пров. сt"
             ],
             "items": {
               "430": {
@@ -8250,23 +8490,23 @@
               },
               "1602": {
                 "id": 1602,
-                "value": "пров. Товариський"
+                "value": "пров. Снайперський"
               },
               "1603": {
                 "id": 1603,
-                "value": "пров. Токарний"
+                "value": "пров. Солончаковий"
               },
               "1604": {
                 "id": 1604,
-                "value": "пров. Торговий"
+                "value": "пров. Сонячний"
               },
               "1605": {
                 "id": 1605,
-                "value": "пров. Тульчинський"
+                "value": "пров. Сорочинський"
               },
               "1606": {
                 "id": 1606,
-                "value": "пров. Тютюнника"
+                "value": "пров. Спортивний"
               },
               "1754": {
                 "id": 1754,
@@ -8286,11 +8526,11 @@
               },
               "1607": {
                 "id": 1607,
-                "value": "пров. Універсальний"
+                "value": "пров. Спускний"
               },
               "1608": {
                 "id": 1608,
-                "value": "пров. Ушинського"
+                "value": "пров. Срібний"
               },
               "1971": {
                 "id": 1971,
@@ -8298,19 +8538,19 @@
               },
               "1609": {
                 "id": 1609,
-                "value": "пров. Федосєєва"
+                "value": "пров. Стадіонний"
               },
               "1610": {
                 "id": 1610,
-                "value": "пров. Фестивальний"
+                "value": "пров. Стефаника"
               },
               "1611": {
                 "id": 1611,
-                "value": "пров. Фронтовий"
+                "value": "пров. Стрілецький"
               },
               "1612": {
                 "id": 1612,
-                "value": "пров. Футбольний"
+                "value": "пров. Сурський"
               },
               "2291": {
                 "id": 2291,
@@ -8326,11 +8566,11 @@
               },
               "1613": {
                 "id": 1613,
-                "value": "пров. Хорольський"
+                "value": "пров. Східний"
               },
               "2246": {
                 "id": 2246,
-                "value": "пров. Хлібний"
+                "value": "пров. Сохача Івана"
               },
               "1614": {
                 "id": 1614,
@@ -11574,7 +11814,7 @@
               },
               "1940": {
                 "id": 1940,
-                "value": "вул. Сонячна набережна"
+                "value": "пров. Стальний"
               },
               "2399": {
                 "id": 2399,
@@ -11666,7 +11906,7 @@
               },
               "1787": {
                 "id": 1787,
-                "value": "вул. Степана Бандери"
+                "value": "пров. Спокою"
               },
               "1824": {
                 "id": 1824,
@@ -12107,13 +12347,29 @@
               "2624": {
                 "id": 2624,
                 "value": "пров. Смірнова"
+              },
+              "2716": {
+                "id": 2716,
+                "value": "пров. Сніговий (Таромське)"
+              },
+              "1847": {
+                "id": 1847,
+                "value": "пров. Старолікарняний"
+              },
+              "2278": {
+                "id": 2278,
+                "value": "пров. Степанів Олени"
+              },
+              "2288": {
+                "id": 2288,
+                "value": "пров. Субтельного"
               }
             },
             "unexpanded": []
           },
           "dictionaryComplete": false,
           "inventoryMethod": "source-limited-autocomplete-min3-cap20",
-          "inventoryPendingQueries": 1950,
+          "inventoryPendingQueries": 1910,
           "processedStreetIds": [
             "434",
             "435",
@@ -16576,18 +16832,6 @@
             },
             "437": {
               "queries": [
-                "    v",
-                "    w",
-                "    x",
-                "    y",
-                "    z",
-                "    0",
-                "    1",
-                "    2",
-                "    3",
-                "    4",
-                "    5",
-                "    6",
                 "    7",
                 "    8",
                 "    9",
@@ -17234,7 +17478,19 @@
                 "    r",
                 "    s",
                 "    t",
-                "    u"
+                "    u",
+                "    v",
+                "    w",
+                "    x",
+                "    y",
+                "    z",
+                "    0",
+                "    1",
+                "    2",
+                "    3",
+                "    4",
+                "    5",
+                "    6"
               ],
               "items": {
                 "12840": {
@@ -19929,18 +20185,6 @@
             },
             "421": {
               "queries": [
-                "        к",
-                "        л",
-                "        м",
-                "        н",
-                "        о",
-                "        п",
-                "        р",
-                "        с",
-                "        т",
-                "        у",
-                "        ф",
-                "        х",
                 "        ц",
                 "        ч",
                 "        ш",
@@ -20751,7 +20995,19 @@
                 "        и",
                 "        і",
                 "        ї",
-                "        й"
+                "        й",
+                "        к",
+                "        л",
+                "        м",
+                "        н",
+                "        о",
+                "        п",
+                "        р",
+                "        с",
+                "        т",
+                "        у",
+                "        ф",
+                "        х"
               ],
               "items": {
                 "12602": {
@@ -23380,18 +23636,6 @@
             },
             "438": {
               "queries": [
-                " вм",
-                " вн",
-                " во",
-                " вп",
-                " вр",
-                " вс",
-                " вт",
-                " ву",
-                " вф",
-                " вх",
-                " вц",
-                " вч",
                 " вш",
                 " вщ",
                 " вь",
@@ -23956,7 +24200,19 @@
                 " вї",
                 " вй",
                 " вк",
-                " вл"
+                " вл",
+                " вм",
+                " вн",
+                " во",
+                " вп",
+                " вр",
+                " вс",
+                " вт",
+                " ву",
+                " вф",
+                " вх",
+                " вц",
+                " вч"
               ],
               "items": {
                 "14112": {
@@ -24404,18 +24660,6 @@
             },
             "439": {
               "queries": [
-                "1z",
-                "10",
-                "11",
-                "12",
-                "13",
-                "14",
-                "15",
-                "16",
-                "17",
-                "18",
-                "19",
-                "1.",
                 "1-",
                 "1’",
                 "1'",
@@ -25390,7 +25634,19 @@
                 "1v",
                 "1w",
                 "1x",
-                "1y"
+                "1y",
+                "1z",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "1."
               ],
               "items": {
                 "14272": {
@@ -25890,18 +26146,6 @@
             },
             "440": {
               "queries": [
-                " ф",
-                " х",
-                " ц",
-                " ч",
-                " ш",
-                " щ",
-                " ь",
-                " ю",
-                " я",
-                " ы",
-                " э",
-                " ъ",
                 " ё",
                 " a",
                 " b",
@@ -26138,7 +26382,19 @@
                 " р",
                 " с",
                 " т",
-                " у"
+                " у",
+                " ф",
+                " х",
+                " ц",
+                " ч",
+                " ш",
+                " щ",
+                " ь",
+                " ю",
+                " я",
+                " ы",
+                " э",
+                " ъ"
               ],
               "items": {
                 "14408": {
@@ -26318,18 +26574,6 @@
             },
             "441": {
               "queries": [
-                "0а",
-                "0б",
-                "0в",
-                "0г",
-                "0ґ",
-                "0д",
-                "0е",
-                "0є",
-                "0ж",
-                "0з",
-                "0и",
-                "0і",
                 "0ї",
                 "0й",
                 "0к",
@@ -27304,7 +27548,19 @@
                 ")",
                 "/",
                 "№",
-                "0 "
+                "0 ",
+                "0а",
+                "0б",
+                "0в",
+                "0г",
+                "0ґ",
+                "0д",
+                "0е",
+                "0є",
+                "0ж",
+                "0з",
+                "0и",
+                "0і"
               ],
               "items": {
                 "14523": {
@@ -28795,7 +29051,9 @@
               "86",
               "88",
               "96",
-              "98"
+              "98",
+              "4",
+              "6"
             ],
             "440": [
               "15",
@@ -28875,7 +29133,19 @@
               "26",
               "28",
               "4",
-              "6"
+              "6",
+              "19",
+              "21",
+              "23",
+              "25",
+              "27",
+              "30",
+              "32",
+              "34",
+              "36",
+              "37",
+              "38",
+              "40"
             ]
           }
         }
