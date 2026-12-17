@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797514444336,
+  "generatedAt": 1797545990253,
   "operators": [
     {
       "operatorId": "cherkasy",
-      "fetchedAt": 1797514445188,
-      "expiresAt": 1797557645188,
+      "fetchedAt": 1797545990815,
+      "expiresAt": 1797589190815,
       "sha256": "663f655caca5ebc40435a9b4bfc110fd1c27fded89d350da9a6661f601c6b07d",
       "size": 249557,
       "decodedSize": 1298791,
@@ -13,12 +13,12 @@
     },
     {
       "operatorId": "khmelnytskyi",
-      "fetchedAt": 1797514450893,
-      "expiresAt": 1797557650893,
-      "sha256": "2a6a807bf866d15fe8b470f37bc4e28967f423ac6291b1c58692485930d7d2bc",
-      "size": 552897,
+      "fetchedAt": 1797546001565,
+      "expiresAt": 1797589201565,
+      "sha256": "b7934b7ba5f8878b4dfbd933e45655901d3ea2429d842943079558ef9533d0fc",
+      "size": 552900,
       "decodedSize": 3762390,
-      "url": "https://github.com/oleksii-kyrsenko/svitlo-updates/releases/download/source-cache-data/khmelnytskyi-2a6a807bf866d15fe8b470f37bc4e28967f423ac6291b1c58692485930d7d2bc.json.gz"
+      "url": "https://github.com/oleksii-kyrsenko/svitlo-updates/releases/download/source-cache-data/khmelnytskyi-b7934b7ba5f8878b4dfbd933e45655901d3ea2429d842943079558ef9533d0fc.json.gz"
     },
     {
       "operatorId": "rivne",
@@ -31,6 +31,10 @@
     }
   ],
   "failures": [
+    {
+      "operatorId": "rivne",
+      "reason": "collection_failed"
+    },
     {
       "operatorId": "zaporizhzhia",
       "reason": "collection_failed"
