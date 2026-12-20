@@ -1,5 +1,5 @@
 {
-  "checkedAt": 1797787220371,
+  "checkedAt": 1797802534355,
   "errors": [
     {
       "operatorId": "chernivtsi",
@@ -27,6 +27,10 @@
       "error": "collector_failed"
     },
     {
+      "operatorId": "dtek-donetsk",
+      "error": "collector_failed"
+    },
+    {
       "operatorId": "dtek-pem",
       "error": "collector_failed"
     },
@@ -35,11 +39,7 @@
       "error": "collector_failed"
     },
     {
-      "operatorId": "dtek-donetsk",
-      "error": "collector_failed"
-    },
-    {
-      "operatorId": "zaporizhzhia",
+      "operatorId": "poltava",
       "error": "collector_failed"
     },
     {
@@ -59,7 +59,7 @@
       "error": "collector_failed"
     },
     {
-      "operatorId": "poltava",
+      "operatorId": "zaporizhzhia",
       "error": "collector_failed"
     },
     {
@@ -76,10 +76,6 @@
     },
     {
       "operatorId": "dtek-kyiv",
-      "error": "collector_failed"
-    },
-    {
-      "operatorId": "cek",
       "error": "collector_failed"
     }
   ],
@@ -107,7 +103,7 @@
         "dictionaryComplete": false
       },
       "status": "collected",
-      "records": 103,
+      "records": 43,
       "constraint": null,
       "caseChecks": null
     },
@@ -259,23 +255,18 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "kirovohrad",
-      "targetCity": "Кропивницький",
+      "operatorId": "mykolaiv",
+      "targetCity": "Миколаїв",
       "cityCrawl": {
-        "targetCity": "Кропивницький",
-        "mode": "resumable-official-city-form",
-        "status": "complete",
-        "dictionaryComplete": true,
-        "sourceCityId": "1471",
-        "streetsRead": 71,
-        "streetsKnown": 865,
-        "startedAtStreet": 794,
-        "requestBudgetReached": false
+        "targetCity": "Миколаїв",
+        "cycleComplete": true,
+        "mode": "resumable-city-dictionary",
+        "officialCityCount": 1
       },
       "status": "collected",
-      "records": 0,
+      "records": 188,
       "constraint": null,
-      "caseChecks": null
+      "caseChecks": 191
     },
     {
       "operatorId": "dtek-dnipro",
@@ -292,31 +283,18 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "mykolaiv",
-      "targetCity": "Миколаїв",
-      "cityCrawl": {
-        "targetCity": "Миколаїв",
-        "cycleComplete": false,
-        "mode": "resumable-city-dictionary"
-      },
-      "status": "collected",
-      "records": 329,
-      "constraint": null,
-      "caseChecks": 342
-    },
-    {
       "operatorId": "zakarpattia",
       "targetCity": "Ужгород",
       "cityCrawl": {
         "targetCity": "Ужгород",
         "mode": "city-directory",
-        "status": "partial",
+        "status": "complete",
         "dictionaryComplete": true
       },
       "status": "collected",
-      "records": 319,
+      "records": 314,
       "constraint": null,
-      "caseChecks": 349
+      "caseChecks": 335
     },
     {
       "operatorId": "dtek-odesa",
@@ -356,6 +334,20 @@
         "dictionaryComplete": true
       },
       "status": "collected",
+      "records": 18,
+      "constraint": null,
+      "caseChecks": 20
+    },
+    {
+      "operatorId": "dtek-donetsk",
+      "targetCity": null,
+      "cityCrawl": {
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": true
+      },
+      "status": "not_collected",
       "records": 0,
       "constraint": "no-verified-geographic-context-or-source-data",
       "caseChecks": 20
@@ -389,21 +381,26 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "dtek-donetsk",
-      "targetCity": null,
+      "operatorId": "kirovohrad",
+      "targetCity": "Кропивницький",
       "cityCrawl": {
-        "targetCity": null,
-        "mode": "bounded-sample",
+        "targetCity": "Кропивницький",
+        "mode": "resumable-official-city-form",
         "status": "partial",
-        "dictionaryComplete": true
+        "dictionaryComplete": true,
+        "sourceCityId": "1471",
+        "streetsRead": 397,
+        "streetsKnown": 865,
+        "startedAtStreet": 0,
+        "requestBudgetReached": true
       },
-      "status": "not_collected",
+      "status": "collected",
       "records": 0,
-      "constraint": "no-verified-geographic-context-or-source-data",
-      "caseChecks": 20
+      "constraint": null,
+      "caseChecks": null
     },
     {
-      "operatorId": "zaporizhzhia",
+      "operatorId": "poltava",
       "targetCity": null,
       "cityCrawl": null,
       "status": "not_collected",
@@ -457,7 +454,7 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "poltava",
+      "operatorId": "zaporizhzhia",
       "targetCity": null,
       "cityCrawl": null,
       "status": "not_collected",
@@ -515,25 +512,25 @@
         "status": "partial",
         "dictionaryComplete": false
       },
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "no-verified-geographic-context-or-source-data",
-      "caseChecks": 0
+      "status": "collected",
+      "records": 1,
+      "constraint": null,
+      "caseChecks": 1
     }
   ],
   "collectionMode": "capital",
-  "publicationCheckedAt": 1797788034633,
+  "publicationCheckedAt": 1797803390061,
   "legacyConstraints": [],
   "publication": {
-    "revision": 221,
+    "revision": 222,
     "operators": 15,
-    "records": 4771
+    "records": 4410
   },
   "cityPublication": {
-    "revision": 221,
-    "cities": 121,
-    "retiredCities": 152,
-    "records": 4771,
+    "revision": 222,
+    "cities": 119,
+    "retiredCities": 154,
+    "records": 4410,
     "skippedCities": [],
     "sourceSnapshots": 18,
     "sourceCacheConstraints": []
