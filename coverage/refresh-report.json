@@ -1,8 +1,12 @@
 {
-  "checkedAt": 1797802534355,
+  "checkedAt": 1797809597870,
   "errors": [
     {
       "operatorId": "chernivtsi",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "cherkasy",
       "error": "collector_failed"
     },
     {
@@ -11,11 +15,22 @@
     },
     {
       "operatorId": "volyn",
-      "error": "collector_failed",
-      "checkpointRejected": true
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "prykarpattia",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "sumy",
+      "error": "collector_failed"
     },
     {
       "operatorId": "zhytomyr",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "kirovohrad",
       "error": "collector_failed"
     },
     {
@@ -23,7 +38,11 @@
       "error": "collector_failed"
     },
     {
-      "operatorId": "dtek-dnipro",
+      "operatorId": "cek",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "dtek-kyiv-region",
       "error": "collector_failed"
     },
     {
@@ -39,10 +58,6 @@
       "error": "collector_failed"
     },
     {
-      "operatorId": "poltava",
-      "error": "collector_failed"
-    },
-    {
       "operatorId": "kharkiv",
       "error": "collector_failed"
     },
@@ -55,11 +70,23 @@
       "error": "collector_failed"
     },
     {
+      "operatorId": "zaporizhzhia",
+      "error": "collector_failed"
+    },
+    {
       "operatorId": "naftogaz-teplo",
       "error": "collector_failed"
     },
     {
-      "operatorId": "zaporizhzhia",
+      "operatorId": "atomservice",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "poltava",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "rivne",
       "error": "collector_failed"
     },
     {
@@ -73,20 +100,29 @@
     {
       "operatorId": "ukrzaliznytsia",
       "error": "collector_failed"
-    },
-    {
-      "operatorId": "dtek-kyiv",
-      "error": "collector_failed"
     }
   ],
   "collections": [
     {
       "operatorId": "chernivtsi",
-      "targetCity": "Чернівці",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Чернівці",
+        "targetCity": null,
         "cycleComplete": false,
-        "mode": "resumable-city-dictionary"
+        "mode": "legacy-bounded-discovery"
+      },
+      "status": "not_collected",
+      "records": 0,
+      "constraint": null,
+      "caseChecks": 0
+    },
+    {
+      "operatorId": "cherkasy",
+      "targetCity": null,
+      "cityCrawl": {
+        "targetCity": null,
+        "cycleComplete": false,
+        "mode": "legacy-bounded-discovery"
       },
       "status": "not_collected",
       "records": 0,
@@ -95,159 +131,108 @@
     },
     {
       "operatorId": "lviv",
-      "targetCity": "Львів",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Львів",
-        "mode": "city-directory",
+        "targetCity": null,
+        "mode": "bounded-sample",
         "status": "partial",
         "dictionaryComplete": false
       },
       "status": "collected",
-      "records": 43,
-      "constraint": null,
-      "caseChecks": null
-    },
-    {
-      "operatorId": "cherkasy",
-      "targetCity": "Черкаси",
-      "cityCrawl": {
-        "targetCity": "Черкаси",
-        "mode": "official-current-GPV-city-house-documents",
-        "status": "complete",
-        "dictionaryComplete": false,
-        "allCurrentQueueDocumentsRead": true,
-        "queueDocuments": 12
-      },
-      "status": "collected",
-      "records": 511,
+      "records": 157,
       "constraint": null,
       "caseChecks": null
     },
     {
       "operatorId": "vinnytsia",
-      "targetCity": "Вінниця",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Вінниця",
-        "mode": "current-official-municipal-PDF-literal-houses",
-        "dictionaryComplete": false,
-        "status": "not-collected"
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": false
       },
       "status": "not_collected",
       "records": 0,
       "constraint": null,
-      "caseChecks": null
+      "caseChecks": 0
     },
     {
       "operatorId": "volyn",
-      "targetCity": "Луцьк",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Луцьк",
-        "mode": "resumable-official-city-form",
+        "targetCity": null,
+        "mode": "bounded-sample",
         "status": "partial",
-        "dictionaryComplete": false,
-        "streetFollowups": 0,
-        "discoveredStreets": 500,
-        "sourceSearchExhausted": false,
-        "requestBudgetReached": false
+        "dictionaryComplete": false
       },
       "status": "not_collected",
       "records": 0,
       "constraint": null,
-      "caseChecks": null
-    },
-    {
-      "operatorId": "zhytomyr",
-      "targetCity": "Житомир",
-      "cityCrawl": {
-        "targetCity": "Житомир",
-        "mode": "official-public-bulk-table",
-        "status": "partial"
-      },
-      "status": "not_collected",
-      "records": 0,
-      "constraint": null,
-      "caseChecks": null
-    },
-    {
-      "operatorId": "ternopil",
-      "targetCity": "Тернопіль",
-      "cityCrawl": {
-        "targetCity": "Тернопіль",
-        "mode": "official-public-bulk-table",
-        "status": "complete",
-        "sourceRows": 12203,
-        "targetRows": 505,
-        "targetCityIds": [
-          "1032"
-        ],
-        "dictionaryComplete": true,
-        "sourceTraversal": "complete-public-grouped-table"
-      },
-      "status": "collected",
-      "records": 6653,
-      "constraint": null,
-      "caseChecks": null
+      "caseChecks": 0
     },
     {
       "operatorId": "prykarpattia",
-      "targetCity": "Івано-Франківськ",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Івано-Франківськ",
-        "status": "complete",
-        "mode": "current-official-GPV-documents",
-        "allCurrentQueueDocumentsRead": true,
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
         "dictionaryComplete": false
       },
-      "status": "collected",
-      "records": 624,
+      "status": "not_collected",
+      "records": 0,
       "constraint": null,
-      "caseChecks": null
+      "caseChecks": 0
     },
     {
       "operatorId": "sumy",
-      "targetCity": "Суми",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Суми",
-        "mode": "official-public-bulk-table",
-        "status": "partial",
-        "dictionaryComplete": false,
-        "officialStreetCount": 112,
-        "geographicDiscoveryQueries": 113,
-        "geographicInventory": {
-          "sourceUrl": "https://overpass.kumi.systems/api/interpreter",
-          "sha256": "970eb97168e5833f1f9f063f14623c198a12b03285bc6b13d776583cb0c5a75f",
-          "streets": 616,
-          "terms": 962,
-          "checkedAt": 1796871595202,
-          "attribution": "© OpenStreetMap contributors, ODbL"
-        },
-        "publicProtocolProof": [
-          {
-            "url": "https://www.soe.com.ua/_next/static/chunks/36_ulahlz0a-q.js",
-            "sha256": "d06dd8cc8e82ffb203e4eb9e08a3bbe179f0192b2d45d3d17afe8d0d75560ba3",
-            "kind": "public-client-codec"
-          },
-          {
-            "url": "https://www.soe.com.ua/_next/static/chunks/33sce7dh31n4t.js",
-            "sha256": "02596ecaf647ab0831d772bd638bd5809ba411bade9abc772bb89a6e065adef1",
-            "kind": "GPV-array-index3"
-          }
-        ],
-        "sourceTraversal": "OSM-discovery-to-official-city/street-dictionary-and-house-GPV-column3"
+        "targetCity": null,
+        "cycleComplete": false,
+        "mode": "legacy-bounded-discovery"
       },
-      "status": "collected",
+      "status": "not_collected",
       "records": 0,
       "constraint": null,
-      "caseChecks": null
+      "caseChecks": 0
+    },
+    {
+      "operatorId": "zhytomyr",
+      "targetCity": null,
+      "cityCrawl": {
+        "targetCity": null,
+        "cycleComplete": false,
+        "mode": "legacy-bounded-discovery"
+      },
+      "status": "not_collected",
+      "records": 0,
+      "constraint": null,
+      "caseChecks": 0
+    },
+    {
+      "operatorId": "kirovohrad",
+      "targetCity": null,
+      "cityCrawl": {
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": false
+      },
+      "status": "not_collected",
+      "records": 0,
+      "constraint": null,
+      "caseChecks": 0
     },
     {
       "operatorId": "khmelnytskyi",
-      "targetCity": "Хмельницький",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Хмельницький",
-        "mode": "city-directory",
+        "targetCity": null,
+        "mode": "bounded-sample",
         "status": "partial",
-        "dictionaryComplete": false
+        "dictionaryComplete": true
       },
       "status": "not_collected",
       "records": 0,
@@ -255,77 +240,63 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "mykolaiv",
-      "targetCity": "Миколаїв",
+      "operatorId": "ternopil",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Миколаїв",
-        "cycleComplete": true,
-        "mode": "resumable-city-dictionary",
-        "officialCityCount": 1
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": false
       },
       "status": "collected",
-      "records": 188,
+      "records": 20,
       "constraint": null,
-      "caseChecks": 191
-    },
-    {
-      "operatorId": "dtek-dnipro",
-      "targetCity": "Дніпро",
-      "cityCrawl": {
-        "targetCity": "Дніпро",
-        "mode": "city-directory",
-        "status": "partial",
-        "dictionaryComplete": false
-      },
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "no-verified-geographic-context-or-source-data",
-      "caseChecks": 0
+      "caseChecks": 20
     },
     {
       "operatorId": "zakarpattia",
-      "targetCity": "Ужгород",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Ужгород",
-        "mode": "city-directory",
-        "status": "complete",
-        "dictionaryComplete": true
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": false
       },
       "status": "collected",
-      "records": 314,
+      "records": 20,
       "constraint": null,
-      "caseChecks": 335
+      "caseChecks": 20
     },
     {
-      "operatorId": "dtek-odesa",
-      "targetCity": "Одеса",
+      "operatorId": "cek",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Одеса",
-        "mode": "city-directory",
+        "targetCity": null,
+        "mode": "bounded-sample",
         "status": "partial",
-        "dictionaryComplete": true
+        "dictionaryComplete": false
       },
-      "status": "collected",
+      "status": "not_collected",
       "records": 0,
       "constraint": "no-verified-geographic-context-or-source-data",
       "caseChecks": 0
     },
     {
-      "operatorId": "rivne",
-      "targetCity": "Рівне",
+      "operatorId": "dtek-kyiv-region",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Рівне",
-        "mode": "current-active-official-city-GPV-document",
-        "status": "complete-document",
-        "dictionaryComplete": false
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": true
       },
-      "status": "collected",
-      "records": 197,
-      "constraint": null,
-      "caseChecks": null
+      "status": "not_collected",
+      "records": 0,
+      "constraint": "no-verified-geographic-context-or-source-data",
+      "caseChecks": 0
     },
     {
-      "operatorId": "dtek-kyiv-region",
+      "operatorId": "dtek-odesa",
       "targetCity": null,
       "cityCrawl": {
         "targetCity": null,
@@ -350,7 +321,20 @@
       "status": "not_collected",
       "records": 0,
       "constraint": "no-verified-geographic-context-or-source-data",
-      "caseChecks": 20
+      "caseChecks": 0
+    },
+    {
+      "operatorId": "mykolaiv",
+      "targetCity": null,
+      "cityCrawl": {
+        "targetCity": null,
+        "cycleComplete": false,
+        "mode": "legacy-bounded-discovery"
+      },
+      "status": "collected",
+      "records": 44,
+      "constraint": null,
+      "caseChecks": 48
     },
     {
       "operatorId": "dtek-pem",
@@ -381,32 +365,32 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "kirovohrad",
-      "targetCity": "Кропивницький",
+      "operatorId": "dtek-kyiv",
+      "targetCity": null,
       "cityCrawl": {
-        "targetCity": "Кропивницький",
-        "mode": "resumable-official-city-form",
+        "targetCity": null,
+        "mode": "bounded-sample",
         "status": "partial",
-        "dictionaryComplete": true,
-        "sourceCityId": "1471",
-        "streetsRead": 397,
-        "streetsKnown": 865,
-        "startedAtStreet": 0,
-        "requestBudgetReached": true
+        "dictionaryComplete": false
       },
       "status": "collected",
-      "records": 0,
+      "records": 20,
       "constraint": null,
-      "caseChecks": null
+      "caseChecks": 20
     },
     {
-      "operatorId": "poltava",
+      "operatorId": "dtek-dnipro",
       "targetCity": null,
-      "cityCrawl": null,
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "collection-unavailable",
-      "caseChecks": 0
+      "cityCrawl": {
+        "targetCity": null,
+        "mode": "bounded-sample",
+        "status": "partial",
+        "dictionaryComplete": false
+      },
+      "status": "collected",
+      "records": 20,
+      "constraint": null,
+      "caseChecks": 20
     },
     {
       "operatorId": "kharkiv",
@@ -436,13 +420,13 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "atomservice",
+      "operatorId": "zaporizhzhia",
       "targetCity": null,
       "cityCrawl": null,
-      "status": "collected",
-      "records": 28,
-      "constraint": null,
-      "caseChecks": 20
+      "status": "not_collected",
+      "records": 0,
+      "constraint": "collection-unavailable",
+      "caseChecks": 0
     },
     {
       "operatorId": "naftogaz-teplo",
@@ -454,7 +438,25 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "zaporizhzhia",
+      "operatorId": "atomservice",
+      "targetCity": null,
+      "cityCrawl": null,
+      "status": "not_collected",
+      "records": 0,
+      "constraint": "collection-unavailable",
+      "caseChecks": 0
+    },
+    {
+      "operatorId": "poltava",
+      "targetCity": null,
+      "cityCrawl": null,
+      "status": "not_collected",
+      "records": 0,
+      "constraint": "collection-unavailable",
+      "caseChecks": 0
+    },
+    {
+      "operatorId": "rivne",
       "targetCity": null,
       "cityCrawl": null,
       "status": "not_collected",
@@ -488,49 +490,21 @@
       "records": 0,
       "constraint": "collection-unavailable",
       "caseChecks": 0
-    },
-    {
-      "operatorId": "dtek-kyiv",
-      "targetCity": "Київ",
-      "cityCrawl": {
-        "targetCity": "Київ",
-        "mode": "city-directory",
-        "status": "partial",
-        "dictionaryComplete": false
-      },
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "no-verified-geographic-context-or-source-data",
-      "caseChecks": 0
-    },
-    {
-      "operatorId": "cek",
-      "targetCity": "Дніпро",
-      "cityCrawl": {
-        "targetCity": "Дніпро",
-        "mode": "city-directory",
-        "status": "partial",
-        "dictionaryComplete": false
-      },
-      "status": "collected",
-      "records": 1,
-      "constraint": null,
-      "caseChecks": 1
     }
   ],
-  "collectionMode": "capital",
-  "publicationCheckedAt": 1797803390061,
+  "collectionMode": "legacy",
+  "publicationCheckedAt": 1797809715466,
   "legacyConstraints": [],
   "publication": {
-    "revision": 222,
+    "revision": 223,
     "operators": 15,
-    "records": 4410
+    "records": 4444
   },
   "cityPublication": {
-    "revision": 222,
-    "cities": 119,
-    "retiredCities": 154,
-    "records": 4410,
+    "revision": 223,
+    "cities": 120,
+    "retiredCities": 156,
+    "records": 4444,
     "skippedCities": [],
     "sourceSnapshots": 18,
     "sourceCacheConstraints": []
