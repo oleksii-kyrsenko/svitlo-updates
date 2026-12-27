@@ -1,12 +1,25 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1798361325951,
+  "checkedAt": 1798377122591,
   "method": "public-page-health-not-address-coverage",
   "operators": [
     {
       "operatorId": "vinnytsia",
       "sourceUrl": "https://www.voe.com.ua/disconnection/detailed",
-      "checkedAt": 1798361271362,
+      "checkedAt": 1798377074419,
+      "status": "source_protected",
+      "httpStatus": 403,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "leads": [],
+      "consecutiveFailures": 244,
+      "regression": false,
+      "elapsedMs": 166
+    },
+    {
+      "operatorId": "volyn",
+      "sourceUrl": "https://energy.volyn.ua/spozhyvacham/perervy-u-elektropostachanni/hrafik-vidkliuchen/",
+      "checkedAt": 1798377074419,
       "status": "source_protected",
       "httpStatus": 403,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -14,29 +27,16 @@
       "leads": [],
       "consecutiveFailures": 243,
       "regression": false,
-      "elapsedMs": 152
-    },
-    {
-      "operatorId": "volyn",
-      "sourceUrl": "https://energy.volyn.ua/spozhyvacham/perervy-u-elektropostachanni/hrafik-vidkliuchen/",
-      "checkedAt": 1798361271362,
-      "status": "source_protected",
-      "httpStatus": 403,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "bytes": 0,
-      "leads": [],
-      "consecutiveFailures": 242,
-      "regression": false,
-      "elapsedMs": 175
+      "elapsedMs": 267
     },
     {
       "operatorId": "dtek-dnipro",
       "sourceUrl": "https://www.dtek-dnem.com.ua/ua/shutdowns",
-      "checkedAt": 1798361271363,
+      "checkedAt": 1798377074420,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "a3491f51b87b760c3e5c24751ba7fd6f9423f29d0a17746cdd2771dd9953d3b4",
-      "bytes": 1098315,
+      "sha256": "d76fc0aee1f4a9f28ee0dfcf99073342ba67f8b56d30431f5c847712907d0a61",
+      "bytes": 1095165,
       "leads": [
         {
           "url": "https://t.me/DTEKDniprovskiElektromerezhiBot",
@@ -49,62 +49,123 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 2333
+      "elapsedMs": 1913
     },
     {
       "operatorId": "dtek-donetsk",
       "sourceUrl": "https://www.dtek-dem.com.ua/ua/shutdowns",
-      "checkedAt": 1798361271514,
-      "status": "source_protected",
+      "checkedAt": 1798377074585,
+      "status": "page_available",
       "httpStatus": 200,
-      "sha256": "5ebdad456352acece458d46e8c3404df9bde17797b8f12570c3e1e15e7e87c12",
-      "bytes": 905,
-      "leads": [],
-      "consecutiveFailures": 3,
+      "sha256": "7fffda5409fc6dccb31d3c7c3a1d13a3d0b4c48b0b87e09e2b868293829ac5e8",
+      "bytes": 478343,
+      "leads": [
+        {
+          "url": "https://t.me/DTEKDonetskiElektromerezhiBot",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.dtek-dem.com.ua/ua/shutdowns",
+          "status": "needs_source_review"
+        }
+      ],
+      "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 139
+      "elapsedMs": 1843
     },
     {
       "operatorId": "zhytomyr",
       "sourceUrl": "https://www.ztoe.com.ua/unhooking-search.php",
-      "checkedAt": 1798361271538,
-      "status": "source_unavailable",
-      "error": "URLError",
-      "consecutiveFailures": 1,
-      "regression": true,
-      "elapsedMs": 20139
+      "checkedAt": 1798377074687,
+      "status": "page_available",
+      "httpStatus": 200,
+      "sha256": "b969a827ece21805b058493a9cfe154efd3c5ca5a9a6ece98ffc1b912636f16c",
+      "bytes": 242289,
+      "leads": [
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=1",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=10",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=11",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=12",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=2",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=3",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=4",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=5",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=6",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=7",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=8",
+          "status": "needs_source_review"
+        },
+        {
+          "url": "https://www.ztoe.com.ua/unhooking-search.php?pidcherga_id=9",
+          "status": "needs_source_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "regression": false,
+      "elapsedMs": 2412
     },
     {
       "operatorId": "zakarpattia",
       "sourceUrl": "https://zakarpat.energy/customers/break-in-electricity-supply/schedule/",
-      "checkedAt": 1798361271654,
+      "checkedAt": 1798377076333,
       "status": "source_protected",
       "httpStatus": 403,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "leads": [],
-      "consecutiveFailures": 243,
+      "consecutiveFailures": 244,
       "regression": false,
-      "elapsedMs": 826
+      "elapsedMs": 1188
     },
     {
       "operatorId": "zaporizhzhia",
       "sourceUrl": "https://www.zoe.com.ua/графіки-погодинних-стабілізаційних/",
-      "checkedAt": 1798361272480,
+      "checkedAt": 1798377076429,
       "status": "source_unavailable",
       "error": "URLError",
-      "consecutiveFailures": 243,
+      "consecutiveFailures": 244,
       "regression": false,
-      "elapsedMs": 20595
+      "elapsedMs": 20575
     },
     {
       "operatorId": "dtek-kyiv",
       "sourceUrl": "https://www.dtek-kem.com.ua/ua/shutdowns",
-      "checkedAt": 1798361273697,
+      "checkedAt": 1798377077100,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "e693deb5477e83cec5866e3c58e59119a99c2a2d025bd7c694bd99f40034197f",
-      "bytes": 661841,
+      "sha256": "360f956d9225730d4da1e11f22251ff3a3eead6d9fe6bac41c32385c64987ec5",
+      "bytes": 666372,
       "leads": [
         {
           "url": "https://t.me/DTEKKyivskielectromerezhibot",
@@ -117,16 +178,16 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 2110
+      "elapsedMs": 2484
     },
     {
       "operatorId": "dtek-kyiv-region",
       "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
-      "checkedAt": 1798361275808,
+      "checkedAt": 1798377077522,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "61b388dd41ceac1971927ac9898eeff91df04948a39a2d2db6460c3f28938c0d",
-      "bytes": 1239968,
+      "sha256": "408d3304ddd44a85b90907fc6c413b89fb006f4418550d4f35341dc0c308fe77",
+      "bytes": 1243292,
       "leads": [
         {
           "url": "https://t.me/DTEKKyivRegionElektromerezhiBot",
@@ -143,15 +204,15 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 2416
+      "elapsedMs": 2430
     },
     {
       "operatorId": "kirovohrad",
       "sourceUrl": "https://kiroe.com.ua/electricity-blackout",
-      "checkedAt": 1798361278224,
+      "checkedAt": 1798377079585,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "80fbefb22ec4d1828b70b8d5c34f899cdc3ba9af29745c5fb8f3ce292e5f0ed5",
+      "sha256": "404b7afc620a0cb5de39f65ce06d4b4a07f7a615a5bae6ac31239d56dd5cce85",
       "bytes": 177721,
       "leads": [
         {
@@ -257,15 +318,15 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1062
+      "elapsedMs": 1163
     },
     {
       "operatorId": "luhansk",
       "sourceUrl": "https://www.nerc.gov.ua/reyestri-nkrekp/licenzijnij-reyestr-nkrekp",
-      "checkedAt": 1798361279286,
+      "checkedAt": 1798377079953,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "ead7b6cb3e3abb314ca6ffc1501259c361a9ad75c5601ede19119c356a0756f7",
+      "sha256": "157e59ce4516456cc9b6582ffd1bf92437e5c8596a35384c48f86668f69ba00e",
       "bytes": 215464,
       "leads": [
         {
@@ -311,12 +372,12 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 2408
+      "elapsedMs": 2534
     },
     {
       "operatorId": "lviv",
       "sourceUrl": "https://poweron.loe.lviv.ua/",
-      "checkedAt": 1798361281695,
+      "checkedAt": 1798377080749,
       "status": "page_available",
       "httpStatus": 200,
       "sha256": "b8fdf0171ec9279998b07e3efbea0aa13221ec490096675baf5c0f63781a5a22",
@@ -324,12 +385,12 @@
       "leads": [],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 419
+      "elapsedMs": 636
     },
     {
       "operatorId": "mykolaiv",
       "sourceUrl": "https://off.energy.mk.ua/",
-      "checkedAt": 1798361282115,
+      "checkedAt": 1798377081385,
       "status": "page_available",
       "httpStatus": 200,
       "sha256": "6a464f35a5cc0aaa13d9a62d569dc6ce3f0df3c6d4cdde63d1f4bf989d52695b",
@@ -346,16 +407,16 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 935
+      "elapsedMs": 736
     },
     {
       "operatorId": "dtek-odesa",
       "sourceUrl": "https://www.dtek-oem.com.ua/ua/shutdowns",
-      "checkedAt": 1798361283051,
+      "checkedAt": 1798377082121,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "00c399968d2543d0fca9e5a7dce59a8d422e73118a1cd9cc6a5273eceb916354",
-      "bytes": 909651,
+      "sha256": "0ce0386fa346c131a2c8ae81f215f1b3a38b53e42f2b5f2ff69790f1f9d8659e",
+      "bytes": 910539,
       "leads": [
         {
           "url": "https://t.me/DTEKKyivskielectromerezhibot",
@@ -372,35 +433,35 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 2755
+      "elapsedMs": 2414
     },
     {
       "operatorId": "poltava",
       "sourceUrl": "https://www.poe.pl.ua/disconnection/hrafik-pohodynnoho-vidkliuchennia-elektroenerhii/",
-      "checkedAt": 1798361285806,
+      "checkedAt": 1798377082487,
       "status": "source_unavailable",
       "error": "URLError",
-      "consecutiveFailures": 243,
+      "consecutiveFailures": 244,
       "regression": false,
-      "elapsedMs": 40144
+      "elapsedMs": 40103
     },
     {
       "operatorId": "prykarpattia",
       "sourceUrl": "https://oe.if.ua/uk/emergency_shutdowns",
-      "checkedAt": 1798361291678,
+      "checkedAt": 1798377084536,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "1bbd70c90d5e61e3ac95cc0f6561e82ac300ab2c8eae35847b9f4bf63bc9883d",
-      "bytes": 11524,
+      "sha256": "b18c9fa38e9e4e8f023a8c455669d12ea50f9035980a093f854fe800efa36573",
+      "bytes": 11516,
       "leads": [],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 734
+      "elapsedMs": 692
     },
     {
       "operatorId": "sumy",
       "sourceUrl": "https://www.soe.com.ua/consumers/shutdowns",
-      "checkedAt": 1798361292412,
+      "checkedAt": 1798377085228,
       "status": "page_available",
       "httpStatus": 200,
       "sha256": "12387a342d8487221ee19fc349253b854b61feeec43967010eee158a96247043",
@@ -408,15 +469,15 @@
       "leads": [],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1103
+      "elapsedMs": 1072
     },
     {
       "operatorId": "rivne",
       "sourceUrl": "https://www.roe.vsei.ua/disconnections",
-      "checkedAt": 1798361293076,
+      "checkedAt": 1798377086300,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "17886ce1a87fbc01a3947610e27498d8ab57722ea98a1ccfd0509f0cd26d64ad",
+      "sha256": "0bb734170ef05e7801ebcfddd55c73f94c9810d276230e9d8a02d955b51fb123",
       "bytes": 181493,
       "leads": [
         {
@@ -498,12 +559,25 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1924
+      "elapsedMs": 1990
     },
     {
       "operatorId": "ternopil",
       "sourceUrl": "https://www.toe.com.ua/",
-      "checkedAt": 1798361293515,
+      "checkedAt": 1798377088291,
+      "status": "source_protected",
+      "httpStatus": 403,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "leads": [],
+      "consecutiveFailures": 244,
+      "regression": false,
+      "elapsedMs": 50
+    },
+    {
+      "operatorId": "kharkiv",
+      "sourceUrl": "https://oblenergo.kharkiv.ua/uk/gaoinfo",
+      "checkedAt": 1798377088342,
       "status": "source_protected",
       "httpStatus": 403,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -511,28 +585,15 @@
       "leads": [],
       "consecutiveFailures": 243,
       "regression": false,
-      "elapsedMs": 144
-    },
-    {
-      "operatorId": "kharkiv",
-      "sourceUrl": "https://oblenergo.kharkiv.ua/uk/gaoinfo",
-      "checkedAt": 1798361293660,
-      "status": "source_protected",
-      "httpStatus": 403,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "bytes": 0,
-      "leads": [],
-      "consecutiveFailures": 242,
-      "regression": false,
-      "elapsedMs": 141
+      "elapsedMs": 208
     },
     {
       "operatorId": "kherson",
       "sourceUrl": "https://ksoe.com.ua/",
-      "checkedAt": 1798361293802,
+      "checkedAt": 1798377088550,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "c4058c71e22866d65160edf995801f0b93c00ee883488001bc4ebfef4aaad05f",
+      "sha256": "fb3d3baf7d1504c3ad6370e87cbfc92a7c07aa898e3b7383665be9ff7843da85",
       "bytes": 74669,
       "leads": [
         {
@@ -558,12 +619,12 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1763
+      "elapsedMs": 1771
     },
     {
       "operatorId": "khmelnytskyi",
       "sourceUrl": "https://hoe.com.ua/page/informatsija-vidkljuchennja",
-      "checkedAt": 1798361295000,
+      "checkedAt": 1798377090321,
       "status": "page_available",
       "httpStatus": 200,
       "sha256": "be4f97d30ea57d9bd6490902b638dcdd76b0e4b6cfc978c3effe0dd6dfac94d6",
@@ -596,12 +657,12 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1473
+      "elapsedMs": 1479
     },
     {
       "operatorId": "cherkasy",
       "sourceUrl": "https://www.cherkasyoblenergo.com/off",
-      "checkedAt": 1798361295566,
+      "checkedAt": 1798377091800,
       "status": "page_available",
       "httpStatus": 200,
       "sha256": "44b8b7344881892120fef54c79d4e96ba78cb6d9558b987298e21a80e96c469b",
@@ -626,39 +687,39 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1246
+      "elapsedMs": 1206
     },
     {
       "operatorId": "chernivtsi",
       "sourceUrl": "https://oblenergo.cv.ua/shutdowns/",
-      "checkedAt": 1798361296473,
+      "checkedAt": 1798377093007,
       "status": "source_protected",
       "httpStatus": 403,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "leads": [],
-      "consecutiveFailures": 242,
+      "consecutiveFailures": 243,
       "regression": false,
-      "elapsedMs": 339
+      "elapsedMs": 229
     },
     {
       "operatorId": "chernihiv",
       "sourceUrl": "https://chernihivoblenergo.com.ua/blackouts",
-      "checkedAt": 1798361296812,
+      "checkedAt": 1798377093237,
       "status": "source_unavailable",
       "error": "URLError",
-      "consecutiveFailures": 243,
+      "consecutiveFailures": 244,
       "regression": false,
-      "elapsedMs": 795
+      "elapsedMs": 990
     },
     {
       "operatorId": "dtek-pem",
       "sourceUrl": "https://www.dtek-pem.com.ua/ua/shutdowns-schedule",
-      "checkedAt": 1798361296813,
+      "checkedAt": 1798377094228,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "0b047cdeb6bb1f9c609925ff78ce0b71ea3bc98d071d9343f7b5d9e975549a9b",
-      "bytes": 65435,
+      "sha256": "ae865e94c8dfabb638a9bc0f817634bc592682517b45ac8391b980209dd4c79a",
+      "bytes": 65434,
       "leads": [
         {
           "url": "https://www.dtek-pem.com.ua/ua/shutdowns-schedule",
@@ -667,16 +728,16 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1184
+      "elapsedMs": 1140
     },
     {
       "operatorId": "dtek-vvm",
       "sourceUrl": "https://www.dtek-vvm.com.ua/ua/shutdowns-schedule",
-      "checkedAt": 1798361297607,
+      "checkedAt": 1798377095368,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "432a4d8349dc516a9c7363ab6805b7ed3ff0b668783c09bfa0330e903d6ff8e4",
-      "bytes": 64963,
+      "sha256": "b25c05d111cc4ffb919dd3c6cc9d91dbc9bf3c746be1a52e976ddbcf1670b9bd",
+      "bytes": 64964,
       "leads": [
         {
           "url": "https://www.dtek-vvm.com.ua/ua/shutdowns-schedule",
@@ -685,12 +746,12 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1738
+      "elapsedMs": 1221
     },
     {
       "operatorId": "cek",
       "sourceUrl": "https://cek.dp.ua/index.php/cpojivaham/vidkliuchennia.html",
-      "checkedAt": 1798361297998,
+      "checkedAt": 1798377096589,
       "status": "page_available",
       "httpStatus": 200,
       "sha256": "fa7151304b1145505c6fdd59bb493972343771c2552c454b46f9b982b1797fa8",
@@ -735,38 +796,38 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1897
+      "elapsedMs": 1549
     },
     {
       "operatorId": "naftogaz-teplo",
       "sourceUrl": "https://www.naftogazteplo.com.ua/?page_id=4582",
-      "checkedAt": 1798361299346,
+      "checkedAt": 1798377097004,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "25c371c21e14623eb3439db7cb2bbd4f65cab67e762880f3e6e53d54af4e77d9",
+      "sha256": "d932d5c42ce56caaedfc53191aca24dae3cc2123886285c63a62bd8c707ee25c",
       "bytes": 1220317,
       "leads": [],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 3526
+      "elapsedMs": 3877
     },
     {
       "operatorId": "ukrzaliznytsia",
       "sourceUrl": "https://uz.gov.ua/about/activity/electropostachannia/electro_consumers/temporary_shutdown/",
-      "checkedAt": 1798361299896,
+      "checkedAt": 1798377098139,
       "status": "source_unavailable",
       "error": "URLError",
-      "consecutiveFailures": 12,
+      "consecutiveFailures": 13,
       "regression": false,
-      "elapsedMs": 20300
+      "elapsedMs": 20259
     },
     {
       "operatorId": "regional-networks",
       "sourceUrl": "https://www.nerc.gov.ua/reyestri-nkrekp/licenzijnij-reyestr-nkrekp",
-      "checkedAt": 1798361302872,
+      "checkedAt": 1798377100882,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "ead7b6cb3e3abb314ca6ffc1501259c361a9ad75c5601ede19119c356a0756f7",
+      "sha256": "157e59ce4516456cc9b6582ffd1bf92437e5c8596a35384c48f86668f69ba00e",
       "bytes": 215464,
       "leads": [
         {
@@ -812,16 +873,16 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 1675
+      "elapsedMs": 1457
     },
     {
       "operatorId": "atomservice",
       "sourceUrl": "https://info.dpem.mk.ua/off_graf.html",
-      "checkedAt": 1798361304547,
+      "checkedAt": 1798377102339,
       "status": "page_available",
       "httpStatus": 200,
-      "sha256": "29996b5e26ddab20c164e7dd7a4fef059b1d47d0d7bfcfeb588d9be5b53eaf8b",
-      "bytes": 632659,
+      "sha256": "8a377359f6b233436fe8b66c57ae49e71be605cf55d0df86c0f37bc187289240",
+      "bytes": 632658,
       "leads": [
         {
           "url": "https://info.dpem.mk.ua/files/cherg2025.pdf",
@@ -898,13 +959,13 @@
       ],
       "consecutiveFailures": 0,
       "regression": false,
-      "elapsedMs": 2130
+      "elapsedMs": 2256
     }
   ],
   "counts": {
-    "page_available": 20,
-    "source_protected": 7,
-    "source_unavailable": 5
+    "page_available": 22,
+    "source_protected": 6,
+    "source_unavailable": 4
   },
   "registry": {
     "pageUrl": "https://www.nerc.gov.ua/reyestri-nkrekp/licenzijnij-reyestr-nkrekp",
