@@ -1,8 +1,12 @@
 {
-  "checkedAt": 1798673931034,
+  "checkedAt": 1798697767387,
   "errors": [
     {
       "operatorId": "chernivtsi",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "vinnytsia",
       "error": "collector_failed"
     },
     {
@@ -16,6 +20,10 @@
     },
     {
       "operatorId": "zakarpattia",
+      "error": "collector_failed"
+    },
+    {
+      "operatorId": "khmelnytskyi",
       "error": "collector_failed"
     },
     {
@@ -63,10 +71,6 @@
       "error": "collector_failed"
     },
     {
-      "operatorId": "atomservice",
-      "error": "collector_failed"
-    },
-    {
       "operatorId": "naftogaz-teplo",
       "error": "collector_failed"
     },
@@ -84,10 +88,6 @@
     },
     {
       "operatorId": "dtek-kyiv",
-      "error": "collector_failed"
-    },
-    {
-      "operatorId": "cek",
       "error": "collector_failed"
     }
   ],
@@ -115,7 +115,7 @@
         "dictionaryComplete": false
       },
       "status": "collected",
-      "records": 147,
+      "records": 102,
       "constraint": null,
       "caseChecks": null
     },
@@ -142,11 +142,10 @@
         "targetCity": "Вінниця",
         "mode": "current-official-municipal-PDF-literal-houses",
         "dictionaryComplete": false,
-        "status": "complete-document-partial-house-coverage",
-        "allMunicipalQueuesRead": true
+        "status": "not-collected"
       },
-      "status": "collected",
-      "records": 131,
+      "status": "not_collected",
+      "records": 0,
       "constraint": null,
       "caseChecks": null
     },
@@ -188,7 +187,7 @@
         "targetCity": "Тернопіль",
         "mode": "official-public-bulk-table",
         "status": "complete",
-        "sourceRows": 12210,
+        "sourceRows": 12230,
         "targetRows": 501,
         "targetCityIds": [
           "1032"
@@ -207,7 +206,7 @@
       "cityCrawl": {
         "targetCity": "Ужгород",
         "mode": "city-directory",
-        "status": "partial",
+        "status": "complete",
         "dictionaryComplete": true
       },
       "status": "not_collected",
@@ -276,10 +275,10 @@
         "status": "partial",
         "dictionaryComplete": false
       },
-      "status": "collected",
-      "records": 1,
+      "status": "not_collected",
+      "records": 0,
       "constraint": null,
-      "caseChecks": 1
+      "caseChecks": 0
     },
     {
       "operatorId": "dtek-dnipro",
@@ -304,9 +303,9 @@
         "mode": "resumable-city-dictionary"
       },
       "status": "collected",
-      "records": 364,
+      "records": 360,
       "constraint": null,
-      "caseChecks": 365
+      "caseChecks": 366
     },
     {
       "operatorId": "dtek-odesa",
@@ -393,6 +392,15 @@
       "caseChecks": 0
     },
     {
+      "operatorId": "poltava",
+      "targetCity": null,
+      "cityCrawl": null,
+      "status": "not_collected",
+      "records": 0,
+      "constraint": "collection-unavailable",
+      "caseChecks": 0
+    },
+    {
       "operatorId": "kirovohrad",
       "targetCity": "Кропивницький",
       "cityCrawl": {
@@ -403,22 +411,13 @@
         "sourceCityId": "1471",
         "streetsRead": 397,
         "streetsKnown": 865,
-        "startedAtStreet": 0,
+        "startedAtStreet": 397,
         "requestBudgetReached": true
       },
       "status": "collected",
       "records": 0,
       "constraint": null,
       "caseChecks": null
-    },
-    {
-      "operatorId": "poltava",
-      "targetCity": null,
-      "cityCrawl": null,
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "collection-unavailable",
-      "caseChecks": 0
     },
     {
       "operatorId": "kharkiv",
@@ -448,16 +447,16 @@
       "caseChecks": 0
     },
     {
-      "operatorId": "zaporizhzhia",
+      "operatorId": "atomservice",
       "targetCity": null,
       "cityCrawl": null,
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "collection-unavailable",
-      "caseChecks": 0
+      "status": "collected",
+      "records": 28,
+      "constraint": null,
+      "caseChecks": 20
     },
     {
-      "operatorId": "atomservice",
+      "operatorId": "zaporizhzhia",
       "targetCity": null,
       "cityCrawl": null,
       "status": "not_collected",
@@ -524,25 +523,25 @@
         "status": "partial",
         "dictionaryComplete": false
       },
-      "status": "not_collected",
-      "records": 0,
-      "constraint": "no-verified-geographic-context-or-source-data",
-      "caseChecks": 0
+      "status": "collected",
+      "records": 1,
+      "constraint": null,
+      "caseChecks": 1
     }
   ],
   "collectionMode": "capital",
-  "publicationCheckedAt": 1798674750104,
+  "publicationCheckedAt": 1798698618686,
   "legacyConstraints": [],
   "publication": {
-    "revision": 275,
+    "revision": 276,
     "operators": 13,
-    "records": 3615
+    "records": 3519
   },
   "cityPublication": {
-    "revision": 275,
+    "revision": 276,
     "cities": 114,
     "retiredCities": 202,
-    "records": 3615,
+    "records": 3519,
     "skippedCities": [],
     "sourceSnapshots": 15,
     "sourceCacheConstraints": []
